@@ -1,0 +1,393 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: bisque;
+  color: #68452f;
+}
+
+.pagina {
+  min-height: 100vh;
+  background: linear-gradient(135deg, bisque, #fff5e9);
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+  padding: 35px 8%;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  background-color: #e8d0b5;
+
+  border-bottom: 3px solid #c99d72;
+
+  box-shadow: 0 5px 20px rgba(104, 69, 47, 0.2);
+}
+
+.logo {
+  width: 75px;
+  height: 75px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #fff8ef;
+
+  color: #68452f;
+
+  border: 3px solid #c99d72;
+
+  border-radius: 20px;
+
+  font-size: 24px;
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+.logo:hover {
+  transform: scale(1.1) rotate(-5deg);
+  box-shadow: 0 0 20px #c99d72;
+}
+
+.cabecalho h1 {
+  font-size: 42px;
+  color: #68452f;
+  letter-spacing: 2px;
+}
+
+.cabecalho p {
+  margin-top: 7px;
+  color: #80604a;
+}
+
+
+/* APRESENTAÇÃO */
+
+.apresentacao {
+  width: 90%;
+  max-width: 800px;
+
+  margin: auto;
+
+  padding: 55px 0 40px;
+
+  text-align: center;
+}
+
+.subtitulo {
+  display: inline-block;
+
+  padding: 10px 22px;
+
+  background-color: #8b5e3c;
+
+  color: white;
+
+  border-radius: 30px;
+
+  font-size: 13px;
+
+  font-weight: bold;
+
+  margin-bottom: 18px;
+}
+
+.apresentacao h2 {
+  font-size: 34px;
+  color: #68452f;
+}
+
+.apresentacao p {
+  margin-top: 12px;
+
+  color: #80604a;
+
+  font-size: 17px;
+
+  line-height: 1.6;
+}
+
+
+/* CARDS */
+
+.cards {
+  width: 90%;
+  max-width: 1150px;
+
+  margin: auto;
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 28px;
+}
+
+.card {
+  background-color: #fff8ef;
+
+  border: 2px solid #e2c7aa;
+
+  border-radius: 25px;
+
+  overflow: hidden;
+
+  text-align: center;
+
+  box-shadow: 0 10px 25px rgba(104, 69, 47, 0.15);
+
+  transition: all 0.4s ease;
+}
+
+
+/* EFEITO ESPECIAL */
+
+.card:hover {
+  transform: translateY(-15px) scale(1.03);
+
+  border-color: #b98259;
+
+  box-shadow:
+    0 20px 40px rgba(104, 69, 47, 0.25),
+    0 0 25px rgba(201, 157, 114, 0.5);
+}
+
+
+/* IMAGEM */
+
+.imagem-card {
+  width: 100%;
+  height: 300px;
+
+  overflow: hidden;
+}
+
+.imagem-card img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  display: block;
+
+  transition: transform 0.5s ease;
+}
+
+.card:hover .imagem-card img {
+  transform: scale(1.1);
+}
+
+
+/* CONTEÚDO */
+
+.conteudo-card {
+  padding: 22px;
+}
+
+.numero {
+  width: 40px;
+  height: 40px;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background-color: #d9b58e;
+
+  color: white;
+
+  font-weight: bold;
+
+  transition: 0.4s;
+}
+
+.card:hover .numero {
+  transform: rotate(360deg);
+}
+
+.conteudo-card h2 {
+  color: #68452f;
+
+  font-size: 22px;
+
+  margin-top: 10px;
+
+  margin-bottom: 12px;
+}
+
+.conteudo-card p {
+  color: #80604a;
+
+  font-size: 15px;
+
+  line-height: 1.6;
+
+  min-height: 95px;
+}
+
+
+/* BOTÃO */
+
+.conteudo-card button {
+  margin-top: 18px;
+
+  padding: 11px 25px;
+
+  border: none;
+
+  border-radius: 25px;
+
+  background-color: #8b5e3c;
+
+  color: white;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.conteudo-card button:hover {
+  background-color: #68452f;
+
+  transform: scale(1.08);
+
+  box-shadow: 0 8px 18px rgba(104, 69, 47, 0.3);
+}
+
+
+/* CARD DESTAQUE */
+
+.destaque {
+  background: linear-gradient(
+    145deg,
+    #fff8ef,
+    #f0dcc5
+  );
+}
+
+
+/* FRASES */
+
+.frases {
+  width: 90%;
+  max-width: 1150px;
+
+  margin: 60px auto;
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 20px;
+}
+
+.frase {
+  padding: 28px;
+
+  text-align: center;
+
+  background-color: #fff8ef;
+
+  border: 1px solid #e2c7aa;
+
+  border-radius: 20px;
+
+  transition: 0.3s;
+}
+
+.frase:hover {
+  transform: translateY(-8px);
+
+  box-shadow: 0 15px 30px rgba(104, 69, 47, 0.18);
+}
+
+.frase strong {
+  font-size: 25px;
+  color: #a66f47;
+}
+
+.frase h3 {
+  margin: 10px 0;
+
+  color: #68452f;
+
+  font-size: 18px;
+}
+
+.frase p {
+  color: #80604a;
+
+  font-size: 14px;
+
+  line-height: 1.5;
+}
+
+
+/* RODAPÉ */
+
+footer {
+  padding: 25px;
+
+  margin-top: 30px;
+
+  text-align: center;
+
+  background-color: #68452f;
+
+  color: white;
+}
+
+footer strong {
+  font-size: 20px;
+}
+
+footer p {
+  margin-top: 7px;
+
+  font-size: 14px;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .frases {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .cabecalho {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cabecalho h1 {
+    font-size: 32px;
+  }
+
+  .apresentacao h2 {
+    font-size: 27px;
+  }
+
+}
