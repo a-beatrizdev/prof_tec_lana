@@ -25,11 +25,11 @@ function TecLana() {
       <header className="cabecalho">
 
         <div className="logo">
-          TL
+          JTG
         </div>
 
         <div>
-          <h1>TEC-LANA</h1>
+          <h1> JAYTech Girls </h1>
 
           <p>
             Tecnologia, inovação e transformação
@@ -86,7 +86,7 @@ function TecLana() {
             </p>
 
             <button>
-              TEC-LANA
+                JAYTech Girls
             </button>
 
           </div>
@@ -222,7 +222,7 @@ function TecLana() {
       <footer>
 
         <strong>
-          TEC-LANA
+           JAYTech Girls
         </strong>
 
         <p>
