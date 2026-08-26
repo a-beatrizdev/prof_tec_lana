@@ -391,3 +391,810 @@ footer p {
   }
 
 }
+
+/* =========================================================
+   ACESSIBILIDADE - JAYTech Girls
+   ========================================================= */
+
+/* Variáveis padrão */
+:root {
+  --cor-fundo: #f8f3ef;
+  --cor-texto: #3f3028;
+  --cor-titulo: #68452f;
+  --cor-destaque: #8b5e3c;
+  --cor-branco: #ffffff;
+  --cor-foco: #005fcc;
+}
+
+/* =========================================================
+   1. PAINEL DE ACESSIBILIDADE
+   ========================================================= */
+
+.painel-acessibilidade {
+  width: 100%;
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+
+  gap: 10px;
+
+  padding: 12px 20px;
+
+  background: #2f211a;
+  color: #ffffff;
+
+  position: relative;
+  z-index: 1000;
+}
+
+.titulo-acessibilidade {
+  font-weight: 700;
+  margin-right: 8px;
+}
+
+.controle-acessibilidade {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.controle-acessibilidade span {
+  margin-right: 5px;
+}
+
+.painel-acessibilidade button {
+  min-width: 42px;
+  min-height: 40px;
+
+  border: 2px solid #ffffff;
+  border-radius: 6px;
+
+  background: #ffffff;
+  color: #2f211a;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.painel-acessibilidade button:hover {
+  background: #ead7c7;
+}
+
+.painel-acessibilidade button[aria-pressed="true"] {
+  background: #d9a066;
+  color: #1e130d;
+}
+
+.botao-acessibilidade {
+  padding: 8px 14px;
+}
+
+/* =========================================================
+   LINK "PULAR PARA O CONTEÚDO"
+   ========================================================= */
+
+.link-pular-conteudo {
+  position: absolute;
+  top: -100px;
+  left: 10px;
+
+  padding: 12px 18px;
+
+  background: #ffffff;
+  color: #000000;
+
+  font-weight: 700;
+
+  border: 3px solid var(--cor-foco);
+  border-radius: 5px;
+
+  z-index: 9999;
+}
+
+.link-pular-conteudo:focus {
+  top: 10px;
+}
+
+/* =========================================================
+   2. TAMANHO DA FONTE
+   ========================================================= */
+
+/*
+  O usuário pode escolher:
+  .fonte-pequena
+  .fonte-normal
+  .fonte-grande
+*/
+
+.pagina.fonte-pequena {
+  font-size: 90%;
+}
+
+.pagina.fonte-normal {
+  font-size: 100%;
+}
+
+.pagina.fonte-grande {
+  font-size: 120%;
+}
+
+.pagina.fonte-grande p {
+  line-height: 1.8;
+}
+
+.pagina.fonte-grande .card h2 {
+  font-size: 1.7rem;
+}
+
+.pagina.fonte-grande .frase h3 {
+  font-size: 1.3rem;
+}
+
+/* =========================================================
+   3. ALTO CONTRASTE
+   ========================================================= */
+
+.pagina.alto-contraste {
+  --cor-fundo: #000000;
+  --cor-texto: #ffffff;
+  --cor-titulo: #ffffff;
+  --cor-destaque: #ffff00;
+  --cor-branco: #000000;
+
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+
+.pagina.alto-contraste .cabecalho,
+.pagina.alto-contraste .apresentacao,
+.pagina.alto-contraste .frases,
+.pagina.alto-contraste footer {
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+
+.pagina.alto-contraste h1,
+.pagina.alto-contraste h2,
+.pagina.alto-contraste h3,
+.pagina.alto-contraste p,
+.pagina.alto-contraste span,
+.pagina.alto-contraste strong {
+  color: #ffffff !important;
+}
+
+.pagina.alto-contraste .card {
+  background: #000000 !important;
+  color: #ffffff !important;
+
+  border: 3px solid #ffffff !important;
+}
+
+.pagina.alto-contraste .numero {
+  color: #ffff00 !important;
+}
+
+.pagina.alto-contraste button {
+  background: #ffff00 !important;
+  color: #000000 !important;
+
+  border: 3px solid #ffffff !important;
+}
+
+.pagina.alto-contraste .subtitulo {
+  color: #ffff00 !important;
+}
+
+.pagina.alto-contraste .painel-acessibilidade {
+  background: #000000;
+  border-bottom: 2px solid #ffffff;
+}
+
+.pagina.alto-contraste .painel-acessibilidade button {
+  background: #ffff00 !important;
+  color: #000000 !important;
+}
+
+.pagina.alto-contraste img {
+  border: 3px solid #ffffff;
+}
+
+/* =========================================================
+   REDUÇÃO DE MOVIMENTOS
+   ========================================================= */
+
+.pagina.reduzir-movimento *,
+.pagina.reduzir-movimento *::before,
+.pagina.reduzir-movimento *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+
+  transition-duration: 0.01ms !important;
+
+  scroll-behavior: auto !important;
+}
+
+/* =========================================================
+   FOCO PARA TECLADO
+   ========================================================= */
+
+button:focus-visible,
+a:focus-visible {
+  outline: 4px solid var(--cor-foco) !important;
+  outline-offset: 4px !important;
+}
+
+.pagina.alto-contraste button:focus-visible,
+.pagina.alto-contraste a:focus-visible {
+  outline: 4px solid #ffff00 !important;
+  outline-offset: 5px !important;
+}
+
+/* =========================================================
+   RESPONSIVIDADE DO PAINEL
+   ========================================================= */
+
+@media (max-width: 768px) {
+  .painel-acessibilidade {
+    flex-direction: column;
+    align-items: stretch;
+
+    padding: 15px;
+  }
+
+  .titulo-acessibilidade {
+    text-align: center;
+    margin-right: 0;
+  }
+
+  .controle-acessibilidade {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .botao-acessibilidade {
+    width: 100%;
+  }
+}
+
+/* =========================================================
+   ACESSIBILIDADE - CORREÇÃO DO ALTO CONTRASTE
+   ========================================================= */
+
+/* Fundo geral */
+.pagina.alto-contraste {
+  background: #121212 !important;
+  color: #f5f5f5 !important;
+}
+
+/* Cabeçalho */
+.pagina.alto-contraste .cabecalho {
+  background: #181818 !important;
+  color: #ffffff !important;
+
+  border-bottom: 3px solid #ffd900 !important;
+  box-shadow: none !important;
+}
+
+/* Logo */
+.pagina.alto-contraste .logo {
+  background: #000000 !important;
+  color: #ffd900 !important;
+
+  border: 3px solid #ffd900 !important;
+}
+
+/* Título do cabeçalho */
+.pagina.alto-contraste .cabecalho h1 {
+  color: #ffd900 !important;
+}
+
+/* Subtítulo do cabeçalho */
+.pagina.alto-contraste .cabecalho p {
+  color: #f2f2f2 !important;
+}
+
+/* =========================================================
+   APRESENTAÇÃO
+   ========================================================= */
+
+.pagina.alto-contraste .apresentacao {
+  background: #121212 !important;
+}
+
+.pagina.alto-contraste .apresentacao h2 {
+  color: #ffd900 !important;
+}
+
+.pagina.alto-contraste .apresentacao p {
+  color: #f2f2f2 !important;
+}
+
+/* Etiqueta "TECNOLOGIA QUE TRANSFORMA" */
+.pagina.alto-contraste .subtitulo {
+  background: #ffd900 !important;
+  color: #000000 !important;
+}
+
+/* =========================================================
+   CARDS
+   ========================================================= */
+
+/*
+   Os cards deixam de ser totalmente pretos.
+   Usamos cinza-escuro para separar visualmente
+   cada card do fundo.
+*/
+
+.pagina.alto-contraste .cards {
+  background: #121212 !important;
+}
+
+.pagina.alto-contraste .card {
+  background: #242424 !important;
+
+  color: #f2f2f2 !important;
+
+  border: 2px solid #ffd900 !important;
+
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.7) !important;
+}
+
+/* Título dos cards */
+.pagina.alto-contraste .conteudo-card h2 {
+  color: #ffd900 !important;
+}
+
+/* Texto dos cards */
+.pagina.alto-contraste .conteudo-card p {
+  color: #f0f0f0 !important;
+
+  line-height: 1.7 !important;
+}
+
+/* Número dos cards */
+.pagina.alto-contraste .numero {
+  background: #ffd900 !important;
+  color: #000000 !important;
+
+  border: 2px solid #ffffff !important;
+}
+
+/* =========================================================
+   BOTÕES DOS CARDS
+   ========================================================= */
+
+.pagina.alto-contraste .conteudo-card button {
+  background: #ffd900 !important;
+  color: #000000 !important;
+
+  border: 2px solid #ffffff !important;
+
+  font-weight: 700 !important;
+}
+
+.pagina.alto-contraste .conteudo-card button:hover {
+  background: #ffffff !important;
+  color: #000000 !important;
+}
+
+/* =========================================================
+   FRASES NA PARTE DE BAIXO
+   ========================================================= */
+
+.pagina.alto-contraste .frases {
+  background: #181818 !important;
+
+  color: #f2f2f2 !important;
+}
+
+.pagina.alto-contraste .frase {
+  color: #f2f2f2 !important;
+}
+
+.pagina.alto-contraste .frase strong {
+  color: #ffd900 !important;
+}
+
+.pagina.alto-contraste .frase h3 {
+  color: #ffd900 !important;
+}
+
+.pagina.alto-contraste .frase p {
+  color: #f0f0f0 !important;
+}
+
+/* =========================================================
+   RODAPÉ
+   ========================================================= */
+
+.pagina.alto-contraste footer {
+  background: #000000 !important;
+
+  color: #f2f2f2 !important;
+
+  border-top: 2px solid #ffd900 !important;
+}
+
+.pagina.alto-contraste footer strong {
+  color: #ffd900 !important;
+}
+
+.pagina.alto-contraste footer p {
+  color: #f0f0f0 !important;
+}
+
+/* =========================================================
+   PAINEL DE ACESSIBILIDADE
+   ========================================================= */
+
+.pagina.alto-contraste .painel-acessibilidade {
+  background: #000000 !important;
+
+  color: #ffffff !important;
+
+  border-bottom: 2px solid #ffd900 !important;
+}
+
+.pagina.alto-contraste .painel-acessibilidade button {
+  background: #ffd900 !important;
+
+  color: #000000 !important;
+
+  border: 2px solid #ffffff !important;
+}
+
+.pagina.alto-contraste .painel-acessibilidade button:hover {
+  background: #ffffff !important;
+
+  color: #000000 !important;
+}
+
+.pagina.alto-contraste .painel-acessibilidade button[aria-pressed="true"] {
+  background: #ffffff !important;
+
+  color: #000000 !important;
+
+  border: 3px solid #ffd900 !important;
+}
+
+/* =========================================================
+   IMAGENS
+   ========================================================= */
+
+.pagina.alto-contraste .imagem-card img {
+  border-bottom: 3px solid #ffd900 !important;
+}
+
+/* =========================================================
+   FOCO DO TECLADO
+   ========================================================= */
+
+.pagina.alto-contraste button:focus-visible,
+.pagina.alto-contraste a:focus-visible {
+  outline: 4px solid #00ffff !important;
+
+  outline-offset: 4px !important;
+}
+
+/* =========================================================
+   REDUÇÃO DE MOVIMENTOS
+   ========================================================= */
+
+.pagina.reduzir-movimento *,
+.pagina.reduzir-movimento *::before,
+.pagina.reduzir-movimento *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+
+  transition-duration: 0.01ms !important;
+
+  scroll-behavior: auto !important;
+}
+
+/* =========================================================
+   TAMANHO DA FONTE
+   ========================================================= */
+
+.pagina.fonte-pequena {
+  font-size: 90%;
+}
+
+.pagina.fonte-normal {
+  font-size: 100%;
+}
+
+.pagina.fonte-grande {
+  font-size: 120%;
+}
+
+.pagina.fonte-grande p {
+  line-height: 1.8;
+}
+
+.pagina.fonte-grande .conteudo-card h2 {
+  font-size: 1.7rem;
+}
+
+.pagina.fonte-grande .frase h3 {
+  font-size: 1.3rem;
+}
+
+/* =========================================================
+   LINK "PULAR PARA O CONTEÚDO"
+   ========================================================= */
+
+.link-pular-conteudo {
+  position: absolute;
+
+  top: -100px;
+  left: 10px;
+
+  padding: 12px 18px;
+
+  background: #ffffff;
+  color: #000000;
+
+  font-weight: 700;
+
+  border: 3px solid #005fcc;
+  border-radius: 5px;
+
+  z-index: 9999;
+}
+
+.link-pular-conteudo:focus {
+  top: 10px;
+}
+
+/* =========================================================
+   RESPONSIVIDADE
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+  .painel-acessibilidade {
+    flex-direction: column;
+    align-items: stretch;
+
+    padding: 15px;
+  }
+
+  .titulo-acessibilidade {
+    text-align: center;
+    margin-right: 0;
+  }
+
+  .controle-acessibilidade {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .botao-acessibilidade {
+    width: 100%;
+  }
+
+}
+
+/* =========================================================
+   ALTO CONTRASTE - VERSÃO COM TEXTO ESCURO
+   ========================================================= */
+
+.pagina.alto-contraste {
+  background: #000000 !important;
+  color: #000000 !important;
+}
+
+/* Cabeçalho */
+.pagina.alto-contraste .cabecalho {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-bottom: 3px solid #ffff00 !important;
+}
+
+.pagina.alto-contraste .cabecalho h1 {
+  color: #ffff00 !important;
+}
+
+.pagina.alto-contraste .cabecalho p {
+  color: #ffffff !important;
+}
+
+/* Logo */
+.pagina.alto-contraste .logo {
+  background: #ffff00 !important;
+  color: #000000 !important;
+  border: 3px solid #ffffff !important;
+}
+
+/* =========================================================
+   APRESENTAÇÃO
+   ========================================================= */
+
+.pagina.alto-contraste .apresentacao {
+  background: #000000 !important;
+}
+
+.pagina.alto-contraste .apresentacao h2 {
+  color: #ffff00 !important;
+}
+
+.pagina.alto-contraste .apresentacao p {
+  color: #ffffff !important;
+}
+
+.pagina.alto-contraste .subtitulo {
+  background: #ffff00 !important;
+  color: #000000 !important;
+}
+
+/* =========================================================
+   CARDS
+   ========================================================= */
+
+/*
+   IMPORTANTE:
+   Os cards ficam BRANCOS e todos os textos ficam PRETOS.
+   Isso evita o problema de texto claro demais.
+*/
+
+.pagina.alto-contraste .cards {
+  background: #000000 !important;
+}
+
+.pagina.alto-contraste .card {
+  background: #ffffff !important;
+  color: #000000 !important;
+
+  border: 4px solid #ffff00 !important;
+
+  box-shadow: none !important;
+}
+
+/* TÍTULO DOS CARDS */
+.pagina.alto-contraste .card h2,
+.pagina.alto-contraste .conteudo-card h2 {
+  color: #000000 !important;
+}
+
+/* TEXTO DOS CARDS */
+.pagina.alto-contraste .card p,
+.pagina.alto-contraste .conteudo-card p {
+  color: #000000 !important;
+
+  background: transparent !important;
+
+  line-height: 1.7 !important;
+
+  opacity: 1 !important;
+}
+
+/* Número */
+.pagina.alto-contraste .numero {
+  background: #000000 !important;
+  color: #ffff00 !important;
+
+  border: 3px solid #ffff00 !important;
+}
+
+/* Botões */
+.pagina.alto-contraste .card button,
+.pagina.alto-contraste .conteudo-card button {
+  background: #000000 !important;
+  color: #ffff00 !important;
+
+  border: 3px solid #000000 !important;
+
+  font-weight: 800 !important;
+}
+
+.pagina.alto-contraste .card button:hover,
+.pagina.alto-contraste .conteudo-card button:hover {
+  background: #ffff00 !important;
+  color: #000000 !important;
+}
+
+/* =========================================================
+   PARTE INFERIOR
+   ========================================================= */
+
+.pagina.alto-contraste .frases {
+  background: #000000 !important;
+  color: #ffffff !important;
+
+  border-top: 3px solid #ffff00 !important;
+}
+
+.pagina.alto-contraste .frase {
+  background: #ffffff !important;
+  color: #000000 !important;
+
+  border: 3px solid #ffff00 !important;
+}
+
+.pagina.alto-contraste .frase h3 {
+  color: #000000 !important;
+}
+
+.pagina.alto-contraste .frase p {
+  color: #000000 !important;
+}
+
+.pagina.alto-contraste .frase strong {
+  color: #000000 !important;
+  background: #ffff00 !important;
+}
+
+/* =========================================================
+   RODAPÉ
+   ========================================================= */
+
+.pagina.alto-contraste footer {
+  background: #000000 !important;
+  color: #ffffff !important;
+
+  border-top: 3px solid #ffff00 !important;
+}
+
+.pagina.alto-contraste footer strong {
+  color: #ffff00 !important;
+}
+
+.pagina.alto-contraste footer p {
+  color: #ffffff !important;
+}
+
+/* =========================================================
+   PAINEL DE ACESSIBILIDADE
+   ========================================================= */
+
+.pagina.alto-contraste .painel-acessibilidade {
+  background: #000000 !important;
+  color: #ffffff !important;
+
+  border-bottom: 3px solid #ffff00 !important;
+}
+
+.pagina.alto-contraste .painel-acessibilidade button {
+  background: #ffffff !important;
+  color: #000000 !important;
+
+  border: 2px solid #ffffff !important;
+}
+
+.pagina.alto-contraste
+.painel-acessibilidade
+button[aria-pressed="true"] {
+  background: #ffff00 !important;
+  color: #000000 !important;
+
+  border: 3px solid #ffffff !important;
+}
+
+/* =========================================================
+   IMAGENS DOS CARDS
+   ========================================================= */
+
+.pagina.alto-contraste .imagem-card img {
+  border: 3px solid #000000 !important;
+}
+
+/* =========================================================
+   FOCO DO TECLADO
+   ========================================================= */
+
+.pagina.alto-contraste button:focus-visible,
+.pagina.alto-contraste a:focus-visible {
+  outline: 4px solid #00ffff !important;
+  outline-offset: 5px !important;
+}
+
